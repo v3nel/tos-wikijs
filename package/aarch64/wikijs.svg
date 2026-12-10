@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Wiki.js</title>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="#0369A1"/>
+  <path d="M256 168c-34-28-78-36-116-28v196c38-8 82 0 116 28 34-28 78-36 116-28V140c-38-8-82 0-116 28z" fill="#F0F9FF"/>
+  <path d="M256 168v196" stroke="#0369A1" stroke-width="14"/>
+  <path d="M170 196h52M170 232h52M290 196h52M290 232h52" stroke="#7DD3FC" stroke-width="12" stroke-linecap="round"/>
+</svg>

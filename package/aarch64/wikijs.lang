@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js 是现代化、功能强大的维基引擎，带可视化编辑器、Markdown、搜索和页面历史。本软件包把数据保存在内置的 SQLite 数据库中。 开源软件，采用 AGPL-3.0 许可证。 支持： https://github.com/requarks/wiki/issues"
+release_note = "1. 首次提供 Wiki.js 2.5.317 的 TOS 7 软件包，镜像已用 SHA-256 固定。</br>2. 网页界面：http://<NAS-IP>:13000"
+important = "首次访问时在安装向导中创建管理员账户。请备份数据目录（页面、上传文件和 SQLite 数据库）。 网页界面：http://<NAS-IP>:13000 需要 DockerEngine。以非 root 用户（UID 1000）运行。 Copyright (c) Nicolas Giard and contributors."
+
+[zh-hk]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js 是現代化、功能強大的維基引擎，附視覺化編輯器、Markdown、搜尋和頁面歷史。本軟件包把資料儲存在內置的 SQLite 資料庫中。 開源軟件，採用 AGPL-3.0 授權條款。 支援： https://github.com/requarks/wiki/issues"
+release_note = "1. 首次提供 Wiki.js 2.5.317 的 TOS 7 軟件包，映像已以 SHA-256 固定。</br>2. 網頁介面：http://<NAS-IP>:13000"
+important = "首次造訪時在安裝精靈中建立管理員帳戶。請備份資料目錄（頁面、上載檔案和 SQLite 資料庫）。 網頁介面：http://<NAS-IP>:13000 需要 DockerEngine。以非 root 使用者（UID 1000）執行。 Copyright (c) Nicolas Giard and contributors."
+
+[en-us]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Open source software, AGPL-3.0 license. Support: https://github.com/requarks/wiki/issues"
+release_note = "1. First TOS 7 package of Wiki.js 2.5.317, image pinned by SHA-256.</br>2. Web interface: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Web interface: http://<NAS-IP>:13000 Requires DockerEngine. Runs as non-root user 1000. Copyright (c) Nicolas Giard and contributors."
+
+[ko-kr]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js는 시각적 편집기, Markdown, 검색, 페이지 기록을 갖춘 현대적이고 강력한 위키 엔진입니다. 이 패키지는 내장 SQLite 데이터베이스에 데이터를 저장합니다. 오픈 소스 소프트웨어, AGPL-3.0 라이선스. 지원: https://github.com/requarks/wiki/issues"
+release_note = "1. Wiki.js 2.5.317의 첫 TOS 7 패키지이며 이미지는 SHA-256으로 고정되어 있습니다.</br>2. 웹 인터페이스: http://<NAS-IP>:13000"
+important = "처음 접속하면 설정 마법사에서 관리자 계정을 만드세요. 데이터 폴더(페이지, 업로드, SQLite 데이터베이스)를 백업하세요. 웹 인터페이스: http://<NAS-IP>:13000 DockerEngine이 필요합니다. root가 아닌 사용자(UID 1000)로 실행됩니다. Copyright (c) Nicolas Giard and contributors."
+
+[ja-jp]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js は、ビジュアルエディター、Markdown、検索、ページ履歴を備えた、モダンで高機能な Wiki エンジンです。このパッケージはデータを内蔵の SQLite データベースに保存します。 オープンソースソフトウェア、AGPL-3.0 ライセンス。 サポート： https://github.com/requarks/wiki/issues"
+release_note = "1. Wiki.js 2.5.317 の最初の TOS 7 パッケージです。イメージは SHA-256 で固定されています。</br>2. Web インターフェース：http://<NAS-IP>:13000"
+important = "初回アクセス時にセットアップウィザードで管理者アカウントを作成してください。データフォルダー（ページ、アップロード、SQLite データベース）をバックアップしてください。 Web インターフェース：http://<NAS-IP>:13000 DockerEngine が必要です。非 root ユーザー（UID 1000）で実行されます。 Copyright (c) Nicolas Giard and contributors."
+
+[de-de]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js ist eine moderne, leistungsstarke Wiki-Engine mit visuellem Editor, Markdown, Suche und Seitenverlauf. Dieses Paket speichert die Daten in einer eingebauten SQLite-Datenbank. Open-Source-Software, Lizenz AGPL-3.0. Support: https://github.com/requarks/wiki/issues"
+release_note = "1. Erstes TOS-7-Paket für Wiki.js 2.5.317, Image per SHA-256 fixiert.</br>2. Weboberfläche: http://<NAS-IP>:13000"
+important = "Legen Sie beim ersten Aufruf im Einrichtungsassistenten das Administratorkonto an. Sichern Sie den Datenordner (Seiten, Uploads und SQLite-Datenbank). Weboberfläche: http://<NAS-IP>:13000 Benötigt DockerEngine. Läuft als Nicht-root-Benutzer 1000. Copyright (c) Nicolas Giard and contributors."
+
+[fr-fr]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js est un moteur de wiki moderne et puissant, avec éditeur visuel, Markdown, recherche et historique des pages. Ce paquet stocke ses données dans une base SQLite intégrée. Logiciel libre, licence AGPL-3.0. Assistance : https://github.com/requarks/wiki/issues"
+release_note = "1. Premier paquet TOS 7 de Wiki.js 2.5.317, image épinglée par SHA-256.</br>2. Interface web : http://<NAS-IP>:13000"
+important = "À la première visite, créez le compte administrateur dans l'assistant de configuration. Sauvegardez le dossier de données (pages, fichiers envoyés et base SQLite). Interface web : http://<NAS-IP>:13000 Nécessite DockerEngine. Fonctionne avec l'utilisateur non root 1000. Copyright (c) Nicolas Giard and contributors."
+
+[it-it]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js è un motore wiki moderno e potente, con editor visuale, Markdown, ricerca e cronologia delle pagine. Questo pacchetto salva i dati in un database SQLite integrato. Software open source, licenza AGPL-3.0. Supporto: https://github.com/requarks/wiki/issues"
+release_note = "1. Primo pacchetto TOS 7 di Wiki.js 2.5.317, immagine fissata con SHA-256.</br>2. Interfaccia web: http://<NAS-IP>:13000"
+important = "Alla prima visita crea l'account amministratore nella procedura guidata. Esegui il backup della cartella dati (pagine, upload e database SQLite). Interfaccia web: http://<NAS-IP>:13000 Richiede DockerEngine. Viene eseguito come utente non root 1000. Copyright (c) Nicolas Giard and contributors."
+
+[es-es]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js es un motor de wiki moderno y potente, con editor visual, Markdown, búsqueda e historial de páginas. Este paquete guarda sus datos en una base SQLite integrada. Software de código abierto, licencia AGPL-3.0. Soporte: https://github.com/requarks/wiki/issues"
+release_note = "1. Primer paquete TOS 7 de Wiki.js 2.5.317, imagen fijada con SHA-256.</br>2. Interfaz web: http://<NAS-IP>:13000"
+important = "En la primera visita crea la cuenta de administrador en el asistente de configuración. Haz copia de seguridad de la carpeta de datos (páginas, subidas y base SQLite). Interfaz web: http://<NAS-IP>:13000 Requiere DockerEngine. Se ejecuta como usuario no root 1000. Copyright (c) Nicolas Giard and contributors."
+
+[hu-hu]
+name = "Wiki.js"
+auth = "Venel"
+descript = "A Wiki.js modern, erőteljes wikimotor vizuális szerkesztővel, Markdownnal, kereséssel és oldaltörténettel. Ez a csomag az adatokat beépített SQLite adatbázisban tárolja. Nyílt forráskódú szoftver, AGPL-3.0 licenc. Támogatás: https://github.com/requarks/wiki/issues"
+release_note = "1. A(z) Wiki.js 2.5.317 első TOS 7 csomagja, a kép SHA-256 azonosítóval rögzítve.</br>2. Webes felület: http://<NAS-IP>:13000"
+important = "Az első látogatáskor hozza létre a rendszergazdai fiókot a telepítővarázslóban. Készítsen biztonsági mentést az adatmappáról (oldalak, feltöltések, SQLite adatbázis). Webes felület: http://<NAS-IP>:13000 DockerEngine szükséges. Nem root felhasználóként (1000) fut. Copyright (c) Nicolas Giard and contributors."
+
+[pl-pl]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js to nowoczesny, rozbudowany silnik wiki z edytorem wizualnym, Markdown, wyszukiwaniem i historią stron. Ten pakiet zapisuje dane we wbudowanej bazie SQLite. Oprogramowanie open source, licencja AGPL-3.0. Wsparcie: https://github.com/requarks/wiki/issues"
+release_note = "1. Pierwszy pakiet TOS 7 dla Wiki.js 2.5.317, obraz przypięty przez SHA-256.</br>2. Interfejs WWW: http://<NAS-IP>:13000"
+important = "Przy pierwszej wizycie utwórz konto administratora w kreatorze konfiguracji. Zrób kopię zapasową folderu danych (strony, przesłane pliki i baza SQLite). Interfejs WWW: http://<NAS-IP>:13000 Wymaga DockerEngine. Działa jako użytkownik inny niż root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[tr-tr]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js; görsel düzenleyici, Markdown, arama ve sayfa geçmişi sunan modern ve güçlü bir wiki motorudur. Bu paket verileri yerleşik bir SQLite veritabanında saklar. Açık kaynak yazılım, AGPL-3.0 lisansı. Destek: https://github.com/requarks/wiki/issues"
+release_note = "1. Wiki.js 2.5.317 için ilk TOS 7 paketi; imaj SHA-256 ile sabitlenmiştir.</br>2. Web arayüzü: http://<NAS-IP>:13000"
+important = "İlk ziyarette kurulum sihirbazında yönetici hesabını oluşturun. Veri klasörünü (sayfalar, yüklemeler ve SQLite veritabanı) yedekleyin. Web arayüzü: http://<NAS-IP>:13000 DockerEngine gerekir. Root olmayan kullanıcıyla (1000) çalışır. Copyright (c) Nicolas Giard and contributors."
+
+[ru-ru]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js — современный мощный движок вики с визуальным редактором, Markdown, поиском и историей страниц. Этот пакет хранит данные во встроенной базе SQLite. Программное обеспечение с открытым исходным кодом, лицензия AGPL-3.0. Поддержка: https://github.com/requarks/wiki/issues"
+release_note = "1. Первый пакет TOS 7 для Wiki.js 2.5.317, образ закреплён по SHA-256.</br>2. Веб-интерфейс: http://<NAS-IP>:13000"
+important = "При первом заходе создайте учётную запись администратора в мастере настройки. Делайте резервную копию папки данных (страницы, загрузки и база SQLite). Веб-интерфейс: http://<NAS-IP>:13000 Требуется DockerEngine. Работает от пользователя без прав root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[pt-pt]
+name = "Wiki.js"
+auth = "Venel"
+descript = "O Wiki.js é um motor de wiki moderno e poderoso, com editor visual, Markdown, pesquisa e histórico de páginas. Este pacote guarda os dados numa base SQLite integrada. Software de código aberto, licença AGPL-3.0. Suporte: https://github.com/requarks/wiki/issues"
+release_note = "1. Primeiro pacote TOS 7 de Wiki.js 2.5.317, imagem fixada por SHA-256.</br>2. Interface web: http://<NAS-IP>:13000"
+important = "Na primeira visita, crie a conta de administrador no assistente de configuração. Faça cópia de segurança da pasta de dados (páginas, envios e base SQLite). Interface web: http://<NAS-IP>:13000 Requer DockerEngine. Executa-se como utilizador não root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[cs-cz]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Open source software, licence AGPL-3.0. Podpora: https://github.com/requarks/wiki/issues"
+release_note = "1. První balíček TOS 7 pro Wiki.js 2.5.317, image je připnut pomocí SHA-256.</br>2. Webové rozhraní: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Webové rozhraní: http://<NAS-IP>:13000 Vyžaduje DockerEngine. Běží pod uživatelem bez práv root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[da-dk]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Open source-software, licens AGPL-3.0. Support: https://github.com/requarks/wiki/issues"
+release_note = "1. Første TOS 7-pakke til Wiki.js 2.5.317, image fastlåst med SHA-256.</br>2. Webgrænseflade: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Webgrænseflade: http://<NAS-IP>:13000 Kræver DockerEngine. Kører som bruger uden root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[nl-nl]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Opensourcesoftware, licentie AGPL-3.0. Ondersteuning: https://github.com/requarks/wiki/issues"
+release_note = "1. Eerste TOS 7-pakket van Wiki.js 2.5.317, image vastgezet met SHA-256.</br>2. Webinterface: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Webinterface: http://<NAS-IP>:13000 Vereist DockerEngine. Draait als gebruiker zonder root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[nb-no]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Åpen kildekode, lisens AGPL-3.0. Støtte: https://github.com/requarks/wiki/issues"
+release_note = "1. Første TOS 7-pakke for Wiki.js 2.5.317, imaget er festet med SHA-256.</br>2. Nettgrensesnitt: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Nettgrensesnitt: http://<NAS-IP>:13000 Krever DockerEngine. Kjører som bruker uten root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[sv-se]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Programvara med öppen källkod, licens AGPL-3.0. Support: https://github.com/requarks/wiki/issues"
+release_note = "1. Första TOS 7-paketet för Wiki.js 2.5.317, avbilden är fastlåst med SHA-256.</br>2. Webbgränssnitt: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Webbgränssnitt: http://<NAS-IP>:13000 Kräver DockerEngine. Körs som icke-root-användare (1000). Copyright (c) Nicolas Giard and contributors."
+
+[el-gr]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Λογισμικό ανοικτού κώδικα, άδεια AGPL-3.0. Υποστήριξη: https://github.com/requarks/wiki/issues"
+release_note = "1. Πρώτο πακέτο TOS 7 για το Wiki.js 2.5.317, η εικόνα είναι καρφωμένη με SHA-256.</br>2. Διεπαφή ιστού: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Διεπαφή ιστού: http://<NAS-IP>:13000 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[ro-ro]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Software open source, licență AGPL-3.0. Asistență: https://github.com/requarks/wiki/issues"
+release_note = "1. Primul pachet TOS 7 pentru Wiki.js 2.5.317, imaginea este fixată prin SHA-256.</br>2. Interfață web: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Interfață web: http://<NAS-IP>:13000 Necesită DockerEngine. Rulează ca utilizator non-root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[th-th]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. ซอฟต์แวร์โอเพนซอร์ส ใบอนุญาต AGPL-3.0 การสนับสนุน: https://github.com/requarks/wiki/issues"
+release_note = "1. แพ็กเกจ TOS 7 รุ่นแรกของ Wiki.js 2.5.317 อิมเมจถูกตรึงด้วย SHA-256</br>2. เว็บอินเทอร์เฟซ: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). เว็บอินเทอร์เฟซ: http://<NAS-IP>:13000 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 1000) Copyright (c) Nicolas Giard and contributors."
+
+[vi-vn]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Phần mềm mã nguồn mở, giấy phép AGPL-3.0. Hỗ trợ: https://github.com/requarks/wiki/issues"
+release_note = "1. Gói TOS 7 đầu tiên của Wiki.js 2.5.317, image được cố định bằng SHA-256.</br>2. Giao diện web: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Giao diện web: http://<NAS-IP>:13000 Yêu cầu DockerEngine. Chạy bằng người dùng không phải root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[id-id]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. Perangkat lunak sumber terbuka, lisensi AGPL-3.0. Dukungan: https://github.com/requarks/wiki/issues"
+release_note = "1. Paket TOS 7 pertama untuk Wiki.js 2.5.317, image dikunci dengan SHA-256.</br>2. Antarmuka web: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). Antarmuka web: http://<NAS-IP>:13000 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[ar-sa]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. برنامج مفتوح المصدر بترخيص AGPL-3.0. الدعم: https://github.com/requarks/wiki/issues"
+release_note = "1. أول حزمة TOS 7 لـ Wiki.js 2.5.317، والصورة مثبّتة بـ SHA-256.</br>2. واجهة الويب: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). واجهة الويب: http://<NAS-IP>:13000 يتطلب DockerEngine. يعمل بمستخدم غير root (1000). Copyright (c) Nicolas Giard and contributors."
+
+[he-il]
+name = "Wiki.js"
+auth = "Venel"
+descript = "Wiki.js is a modern, powerful wiki engine with a visual editor, Markdown, search and page history. This package keeps its data in a built-in SQLite database. תוכנה בקוד פתוח, רישיון AGPL-3.0. תמיכה: https://github.com/requarks/wiki/issues"
+release_note = "1. חבילת TOS 7 ראשונה של Wiki.js 2.5.317, התמונה מקובעת באמצעות SHA-256.</br>2. ממשק אינטרנט: http://<NAS-IP>:13000"
+important = "On the first visit, create the administrator account in the setup wizard. Back up the data folder (pages, uploads and the SQLite database). ממשק אינטרנט: http://<NAS-IP>:13000 דורש DockerEngine. פועל כמשתמש שאינו root (1000). Copyright (c) Nicolas Giard and contributors."

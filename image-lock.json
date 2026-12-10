@@ -1,0 +1,31 @@
+{
+  "app_id": "wikijs",
+  "repository": "requarks/wiki",
+  "tag": "2.5.317",
+  "version": "2.5.317",
+  "revision": "",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright Nicolas Giard and contributors",
+  "support_url": "https://github.com/requarks/wiki/issues",
+  "user": "1000:1000",
+  "ui": true,
+  "healthcheck": true,
+  "host_ports": [
+    13000
+  ],
+  "container_port": 3000,
+  "index_digest": "sha256:e4708eed80c014449c0c8426c8d466c7a52a62131555bb44372fa48378b448b8",
+  "resolved_on": "2026-12-10",
+  "registry": "https://registry-1.docker.io/v2/requarks/wiki/manifests/2.5.317",
+  "notes": "Each TOS package pins the architecture-specific OCI image manifest, not the multi-arch index. Tag 2.5.317 is the 2.x line (the same image as the floating tag 2); Wiki.js 3.x is a different major version with another database model and is not used. The image runs as user node (uid 1000); the Compose repeats user 1000:1000. SQLite is selected with DB_TYPE=sqlite and DB_FILEPATH, so no database container or password is needed.",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:1c7b37a0171577903883c50ffc8fcff98f6de323c80fb629061a4e06562dcf1d"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:38425eed7165f4af8c0dd60b8b99cef74fd31292c455d35cff282fa244376d81"
+    }
+  }
+}

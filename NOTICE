@@ -1,0 +1,16 @@
+This repository packages Wiki.js for TerraMaster TOS 7. The packaging itself —
+Compose templates, language file, icon, build scripts and README — is
+Copyright (c) 2026 Venel and is distributed under the MIT License in the file
+LICENSE.
+
+Wiki.js, the application this package installs, is Copyright Nicolas Giard and contributors
+and is distributed under the AGPL-3.0 license:
+https://github.com/requarks/wiki/blob/main/LICENSE
+
+This repository does not vendor the application. Each TOS package pulls
+requarks/wiki:2.5.317 from Docker Hub by a per-architecture SHA-256 digest
+recorded in image-lock.json.
+
+The icon in package/common/wikijs.svg is an original mark drawn for this TOS
+listing. It is not the upstream Wiki.js logo. It is covered by the MIT
+License of this repository.

@@ -1,0 +1,29 @@
+{
+  "id": "wikijs",
+  "icon": "/images/icons/wikijs.svg",
+  "publisher": "Venel",
+  "path": "http://${ip}:13000",
+  "exec": true,
+  "open_path": true,
+  "help": "https://github.com/requarks/wiki/issues",
+  "version": "2.5.317",
+  "beta": false,
+  "low_version": "7.0",
+  "category": [
+    "Utilities",
+    "Web_Services"
+  ],
+  "depend": [
+    "DockerEngine"
+  ],
+  "relation": [
+    "docker",
+    "DockerEngine"
+  ],
+  "platform": "@PLATFORM@",
+  "official": "https://js.wiki",
+  "application_type": "docker",
+  "compose_project": "wikijs",
+  "user": "wikijs",
+  "allow_open_in_mobile": false
+}

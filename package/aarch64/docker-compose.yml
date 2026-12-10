@@ -1,0 +1,46 @@
+# Wiki.js 2 for TOS 7. Wiki engine with a built-in SQLite database.
+# Open http://<NAS-IP>:13000 and create the administrator account in the setup
+# wizard on the first visit. Everything (pages, uploads, SQLite) is in ./data.
+# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
+# Guide chapter 9: no comments inside the volumes or ports sequences.
+
+version: "3.8"
+
+services:
+  wikijs:
+    image: requarks/wiki:2.5.317@sha256:38425eed7165f4af8c0dd60b8b99cef74fd31292c455d35cff282fa244376d81
+    container_name: wikijs
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "13000:3000"
+    volumes:
+      - ./data:/wiki/data
+    environment:
+      - DB_TYPE=sqlite
+      - DB_FILEPATH=/wiki/data/db.sqlite
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://127.0.0.1:3000/healthz',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+x-app-meta:
+  web:
+    port: 13000
+    protocol: http
