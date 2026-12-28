@@ -1,7 +1,7 @@
 # Package Check Report
 
 - Subject: /workspace/tos-remediate/tos-wikijs/dist/wikijs_x86_64.tar.gz
-- Checked at: 2026-12-28 14:02:32
+- Checked at: 2026-12-28 14:26:11
 - Tool version: 1.0.3
 - Package kind: docker package (with UI)
 - Verdict: **check passed**
